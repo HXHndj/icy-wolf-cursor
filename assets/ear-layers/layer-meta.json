@@ -1,0 +1,29 @@
+{
+  "source_psd": "open.psd",
+  "canvas_size": [
+    1254,
+    1254
+  ],
+  "shared_bbox": [
+    9,
+    7,
+    1246,
+    1253
+  ],
+  "pivot_left_1254": [
+    345,
+    365
+  ],
+  "pivot_right_1254": [
+    880,
+    360
+  ],
+  "outline_rgba": [
+    23,
+    26,
+    45,
+    255
+  ],
+  "zero_deg_max_diff": 0,
+  "ear_layers_mode": "manual-refined"
+}

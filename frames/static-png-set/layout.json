@@ -1,0 +1,263 @@
+{
+  "version": "v5.1",
+  "canvas_size": [
+    512,
+    512
+  ],
+  "anchor_512": [
+    84,
+    84
+  ],
+  "anchor_128": [
+    21,
+    21
+  ],
+  "portrait_size": [
+    352,
+    355
+  ],
+  "portrait_pos": [
+    158,
+    154
+  ],
+  "cursors": {
+    "normal-select": {
+      "hotspot_512": [
+        84,
+        84
+      ],
+      "hotspot_128": [
+        21,
+        21
+      ],
+      "symbol_dest_512": [
+        70,
+        70
+      ]
+    },
+    "help-select": {
+      "hotspot_512": [
+        84,
+        84
+      ],
+      "hotspot_128": [
+        21,
+        21
+      ],
+      "symbol_dest_512": [
+        70,
+        70
+      ]
+    },
+    "work": {
+      "hotspot_512": [
+        84,
+        84
+      ],
+      "hotspot_128": [
+        21,
+        21
+      ],
+      "symbol_dest_512": [
+        70,
+        70
+      ]
+    },
+    "busy": {
+      "hotspot_512": [
+        84,
+        84
+      ],
+      "hotspot_128": [
+        21,
+        21
+      ],
+      "symbol_dest_512": [
+        -6,
+        -6
+      ]
+    },
+    "precision-select": {
+      "hotspot_512": [
+        84,
+        84
+      ],
+      "hotspot_128": [
+        21,
+        21
+      ],
+      "symbol_dest_512": [
+        -7,
+        -7
+      ]
+    },
+    "text-select": {
+      "hotspot_512": [
+        84,
+        84
+      ],
+      "hotspot_128": [
+        21,
+        21
+      ],
+      "symbol_dest_512": [
+        -7,
+        -7
+      ]
+    },
+    "handwriting": {
+      "hotspot_512": [
+        84,
+        160
+      ],
+      "hotspot_128": [
+        21,
+        40
+      ],
+      "symbol_dest_512": [
+        62,
+        5
+      ]
+    },
+    "unavailable": {
+      "hotspot_512": [
+        84,
+        84
+      ],
+      "hotspot_128": [
+        21,
+        21
+      ],
+      "symbol_dest_512": [
+        -6,
+        -6
+      ]
+    },
+    "vertical-resize": {
+      "hotspot_512": [
+        84,
+        84
+      ],
+      "hotspot_128": [
+        21,
+        21
+      ],
+      "symbol_dest_512": [
+        -7,
+        -7
+      ]
+    },
+    "horizontal-resize": {
+      "hotspot_512": [
+        84,
+        84
+      ],
+      "hotspot_128": [
+        21,
+        21
+      ],
+      "symbol_dest_512": [
+        -7,
+        -7
+      ]
+    },
+    "diagonal-resize-nw-se": {
+      "hotspot_512": [
+        84,
+        84
+      ],
+      "hotspot_128": [
+        21,
+        21
+      ],
+      "symbol_dest_512": [
+        -7,
+        -7
+      ]
+    },
+    "diagonal-resize-ne-sw": {
+      "hotspot_512": [
+        84,
+        84
+      ],
+      "hotspot_128": [
+        21,
+        21
+      ],
+      "symbol_dest_512": [
+        -7,
+        -7
+      ]
+    },
+    "move": {
+      "hotspot_512": [
+        84,
+        84
+      ],
+      "hotspot_128": [
+        21,
+        21
+      ],
+      "symbol_dest_512": [
+        -7,
+        -7
+      ]
+    },
+    "alternate-select": {
+      "hotspot_512": [
+        84,
+        84
+      ],
+      "hotspot_128": [
+        21,
+        21
+      ],
+      "symbol_dest_512": [
+        -7,
+        67
+      ]
+    },
+    "link": {
+      "hotspot_512": [
+        84,
+        84
+      ],
+      "hotspot_128": [
+        21,
+        21
+      ],
+      "symbol_dest_512": [
+        11,
+        66
+      ]
+    },
+    "location-select": {
+      "hotspot_512": [
+        84,
+        164
+      ],
+      "hotspot_128": [
+        21,
+        41
+      ],
+      "symbol_dest_512": [
+        -7,
+        4
+      ]
+    },
+    "person-select": {
+      "hotspot_512": [
+        84,
+        84
+      ],
+      "hotspot_128": [
+        21,
+        21
+      ],
+      "symbol_dest_512": [
+        -7,
+        -6
+      ]
+    }
+  }
+}
