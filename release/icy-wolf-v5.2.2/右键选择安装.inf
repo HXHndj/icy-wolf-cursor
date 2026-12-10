@@ -1,0 +1,53 @@
+[Version]
+signature="$CHICAGO$"
+
+[DefaultInstall]
+CopyFiles = Scheme.Cur
+AddReg    = Scheme.Reg
+
+[DestinationDirs]
+Scheme.Cur = 10,"%CUR_DIR%"
+
+[Scheme.Reg]
+HKCU,"Control Panel\Cursors\Schemes","%SCHEME_NAME%",,"%10%\%CUR_DIR%\%pointer%,%10%\%CUR_DIR%\%help%,%10%\%CUR_DIR%\%work%,%10%\%CUR_DIR%\%busy%,%10%\%CUR_DIR%\%cross%,%10%\%CUR_DIR%\%text%,%10%\%CUR_DIR%\%handwrt%,%10%\%CUR_DIR%\%unavailiable%,%10%\%CUR_DIR%\%vert%,%10%\%CUR_DIR%\%horz%,%10%\%CUR_DIR%\%dgn1%,%10%\%CUR_DIR%\%dgn2%,%10%\%CUR_DIR%\%move%,%10%\%CUR_DIR%\%alternate%,%10%\%CUR_DIR%\%link%,%10%\%CUR_DIR%\%pin%,%10%\%CUR_DIR%\%person%"
+HKLM,"SOFTWARE\Microsoft\Windows\CurrentVersion\Runonce\Setup\","",,"rundll32.exe shell32.dll,Control_RunDLL main.cpl,,1"
+
+[Scheme.Cur]
+Normal Select.ani
+Help Select.ani
+Work.ani
+Busy.ani
+Precision Select.ani
+Text Select.ani
+Handwriting.ani
+Unavailable.ani
+Vertical Resize.ani
+Horizontal Resize.ani
+Diagonal Resize 1.ani
+Diagonal Resize 2.ani
+Move.ani
+Alternate Select.ani
+Link.ani
+Location Select.ani
+Person Select.ani
+
+[Strings]
+CUR_DIR       = "Cursors\IcyWolfV5_2_2"
+SCHEME_NAME   = "Icy Wolf v5.2.2"
+pointer       = "Normal Select.ani"
+help          = "Help Select.ani"
+work          = "Work.ani"
+busy          = "Busy.ani"
+cross         = "Precision Select.ani"
+text          = "Text Select.ani"
+handwrt       = "Handwriting.ani"
+unavailiable  = "Unavailable.ani"
+vert          = "Vertical Resize.ani"
+horz          = "Horizontal Resize.ani"
+dgn1          = "Diagonal Resize 1.ani"
+dgn2          = "Diagonal Resize 2.ani"
+move          = "Move.ani"
+alternate     = "Alternate Select.ani"
+link          = "Link.ani"
+pin           = "Location Select.ani"
+person        = "Person Select.ani"

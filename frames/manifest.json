@@ -1,5 +1,5 @@
 {
-  "version": "v5.2.1",
+  "version": "v5.2.2",
   "png_size": [
     512,
     512
@@ -2364,11 +2364,9 @@
           "duration_ms": 50
         }
       ]
-    }
-  },
-  "static": {
+    },
     "precision-select": {
-      "png": "static-png-set/precision-select.png",
+      "gif": "precision-select/precision-select.gif",
       "hotspot_512": [
         84,
         84
@@ -2376,21 +2374,237 @@
       "hotspot_128": [
         21,
         21
-      ]
-    },
-    "handwriting": {
-      "png": "static-png-set/handwriting.png",
-      "hotspot_512": [
-        84,
-        160
       ],
-      "hotspot_128": [
-        21,
-        40
+      "frames": [
+        {
+          "png": "precision-select/frame-01.png",
+          "label": "half",
+          "duration_ms": 100
+        },
+        {
+          "png": "precision-select/frame-02.png",
+          "label": "half",
+          "duration_ms": 100
+        },
+        {
+          "png": "precision-select/frame-03.png",
+          "label": "half",
+          "duration_ms": 100
+        },
+        {
+          "png": "precision-select/frame-04.png",
+          "label": "half",
+          "duration_ms": 100
+        },
+        {
+          "png": "precision-select/frame-05.png",
+          "label": "half",
+          "duration_ms": 100
+        },
+        {
+          "png": "precision-select/frame-06.png",
+          "label": "half",
+          "duration_ms": 100
+        },
+        {
+          "png": "precision-select/frame-07.png",
+          "label": "half",
+          "duration_ms": 50
+        },
+        {
+          "png": "precision-select/frame-08.png",
+          "label": "half r-8",
+          "duration_ms": 50
+        },
+        {
+          "png": "precision-select/frame-09.png",
+          "label": "half r-14",
+          "duration_ms": 50
+        },
+        {
+          "png": "precision-select/frame-10.png",
+          "label": "half r-16",
+          "duration_ms": 50
+        },
+        {
+          "png": "precision-select/frame-11.png",
+          "label": "half r-12",
+          "duration_ms": 50
+        },
+        {
+          "png": "precision-select/frame-12.png",
+          "label": "half r+4",
+          "duration_ms": 50
+        },
+        {
+          "png": "precision-select/frame-13.png",
+          "label": "half r-4",
+          "duration_ms": 50
+        },
+        {
+          "png": "precision-select/frame-14.png",
+          "label": "half r-2",
+          "duration_ms": 50
+        },
+        {
+          "png": "precision-select/frame-15.png",
+          "label": "half",
+          "duration_ms": 100
+        },
+        {
+          "png": "precision-select/frame-16.png",
+          "label": "half",
+          "duration_ms": 100
+        },
+        {
+          "png": "precision-select/frame-17.png",
+          "label": "half",
+          "duration_ms": 100
+        },
+        {
+          "png": "precision-select/frame-18.png",
+          "label": "half",
+          "duration_ms": 100
+        },
+        {
+          "png": "precision-select/frame-19.png",
+          "label": "half",
+          "duration_ms": 100
+        },
+        {
+          "png": "precision-select/frame-20.png",
+          "label": "half",
+          "duration_ms": 100
+        },
+        {
+          "png": "precision-select/frame-21.png",
+          "label": "half",
+          "duration_ms": 100
+        },
+        {
+          "png": "precision-select/frame-22.png",
+          "label": "half",
+          "duration_ms": 100
+        },
+        {
+          "png": "precision-select/frame-23.png",
+          "label": "almo",
+          "duration_ms": 50
+        },
+        {
+          "png": "precision-select/frame-24.png",
+          "label": "clos",
+          "duration_ms": 100
+        },
+        {
+          "png": "precision-select/frame-25.png",
+          "label": "almo",
+          "duration_ms": 50
+        },
+        {
+          "png": "precision-select/frame-26.png",
+          "label": "half",
+          "duration_ms": 100
+        },
+        {
+          "png": "precision-select/frame-27.png",
+          "label": "half",
+          "duration_ms": 100
+        },
+        {
+          "png": "precision-select/frame-28.png",
+          "label": "half",
+          "duration_ms": 100
+        },
+        {
+          "png": "precision-select/frame-29.png",
+          "label": "half",
+          "duration_ms": 100
+        },
+        {
+          "png": "precision-select/frame-30.png",
+          "label": "half",
+          "duration_ms": 50
+        },
+        {
+          "png": "precision-select/frame-31.png",
+          "label": "half r-8",
+          "duration_ms": 50
+        },
+        {
+          "png": "precision-select/frame-32.png",
+          "label": "half r-14",
+          "duration_ms": 50
+        },
+        {
+          "png": "precision-select/frame-33.png",
+          "label": "half r-16",
+          "duration_ms": 50
+        },
+        {
+          "png": "precision-select/frame-34.png",
+          "label": "half r-12",
+          "duration_ms": 50
+        },
+        {
+          "png": "precision-select/frame-35.png",
+          "label": "half r+4",
+          "duration_ms": 50
+        },
+        {
+          "png": "precision-select/frame-36.png",
+          "label": "half r-4",
+          "duration_ms": 50
+        },
+        {
+          "png": "precision-select/frame-37.png",
+          "label": "half r-2",
+          "duration_ms": 50
+        },
+        {
+          "png": "precision-select/frame-38.png",
+          "label": "half",
+          "duration_ms": 100
+        },
+        {
+          "png": "precision-select/frame-39.png",
+          "label": "half",
+          "duration_ms": 100
+        },
+        {
+          "png": "precision-select/frame-40.png",
+          "label": "half",
+          "duration_ms": 100
+        },
+        {
+          "png": "precision-select/frame-41.png",
+          "label": "half",
+          "duration_ms": 100
+        },
+        {
+          "png": "precision-select/frame-42.png",
+          "label": "half",
+          "duration_ms": 100
+        },
+        {
+          "png": "precision-select/frame-43.png",
+          "label": "half",
+          "duration_ms": 100
+        },
+        {
+          "png": "precision-select/frame-44.png",
+          "label": "half",
+          "duration_ms": 100
+        },
+        {
+          "png": "precision-select/frame-45.png",
+          "label": "half",
+          "duration_ms": 100
+        }
       ]
     },
-    "unavailable": {
-      "png": "static-png-set/unavailable.png",
+    "person-select": {
+      "gif": "person-select/person-select.gif",
       "hotspot_512": [
         84,
         84
@@ -2398,21 +2612,182 @@
       "hotspot_128": [
         21,
         21
-      ]
-    },
-    "alternate-select": {
-      "png": "static-png-set/alternate-select.png",
-      "hotspot_512": [
-        84,
-        84
       ],
-      "hotspot_128": [
-        21,
-        21
+      "frames": [
+        {
+          "png": "person-select/frame-01.png",
+          "label": "open",
+          "duration_ms": 100
+        },
+        {
+          "png": "person-select/frame-02.png",
+          "label": "open",
+          "duration_ms": 100
+        },
+        {
+          "png": "person-select/frame-03.png",
+          "label": "open",
+          "duration_ms": 100
+        },
+        {
+          "png": "person-select/frame-04.png",
+          "label": "open",
+          "duration_ms": 100
+        },
+        {
+          "png": "person-select/frame-05.png",
+          "label": "open",
+          "duration_ms": 100
+        },
+        {
+          "png": "person-select/frame-06.png",
+          "label": "open",
+          "duration_ms": 100
+        },
+        {
+          "png": "person-select/frame-07.png",
+          "label": "open",
+          "duration_ms": 100
+        },
+        {
+          "png": "person-select/frame-08.png",
+          "label": "half-b",
+          "duration_ms": 50
+        },
+        {
+          "png": "person-select/frame-09.png",
+          "label": "almost",
+          "duration_ms": 50
+        },
+        {
+          "png": "person-select/frame-10.png",
+          "label": "closed",
+          "duration_ms": 50
+        },
+        {
+          "png": "person-select/frame-11.png",
+          "label": "closed",
+          "duration_ms": 50
+        },
+        {
+          "png": "person-select/frame-12.png",
+          "label": "closed",
+          "duration_ms": 100
+        },
+        {
+          "png": "person-select/frame-13.png",
+          "label": "closed",
+          "duration_ms": 100
+        },
+        {
+          "png": "person-select/frame-14.png",
+          "label": "closed",
+          "duration_ms": 50
+        },
+        {
+          "png": "person-select/frame-15.png",
+          "label": "closed l+6",
+          "duration_ms": 50
+        },
+        {
+          "png": "person-select/frame-16.png",
+          "label": "closed l+14",
+          "duration_ms": 50
+        },
+        {
+          "png": "person-select/frame-17.png",
+          "label": "closed l+10",
+          "duration_ms": 50
+        },
+        {
+          "png": "person-select/frame-18.png",
+          "label": "closed l-4",
+          "duration_ms": 50
+        },
+        {
+          "png": "person-select/frame-19.png",
+          "label": "closed l+2",
+          "duration_ms": 50
+        },
+        {
+          "png": "person-select/frame-20.png",
+          "label": "closed",
+          "duration_ms": 100
+        },
+        {
+          "png": "person-select/frame-21.png",
+          "label": "closed",
+          "duration_ms": 100
+        },
+        {
+          "png": "person-select/frame-22.png",
+          "label": "closed",
+          "duration_ms": 100
+        },
+        {
+          "png": "person-select/frame-23.png",
+          "label": "closed",
+          "duration_ms": 100
+        },
+        {
+          "png": "person-select/frame-24.png",
+          "label": "closed r-6",
+          "duration_ms": 50
+        },
+        {
+          "png": "person-select/frame-25.png",
+          "label": "closed r-14",
+          "duration_ms": 50
+        },
+        {
+          "png": "person-select/frame-26.png",
+          "label": "closed r-10",
+          "duration_ms": 50
+        },
+        {
+          "png": "person-select/frame-27.png",
+          "label": "closed r+4",
+          "duration_ms": 50
+        },
+        {
+          "png": "person-select/frame-28.png",
+          "label": "closed r-2",
+          "duration_ms": 50
+        },
+        {
+          "png": "person-select/frame-29.png",
+          "label": "closed",
+          "duration_ms": 50
+        },
+        {
+          "png": "person-select/frame-30.png",
+          "label": "closed",
+          "duration_ms": 50
+        },
+        {
+          "png": "person-select/frame-31.png",
+          "label": "almost",
+          "duration_ms": 50
+        },
+        {
+          "png": "person-select/frame-32.png",
+          "label": "half-b",
+          "duration_ms": 50
+        },
+        {
+          "png": "person-select/frame-33.png",
+          "label": "open",
+          "duration_ms": 100
+        },
+        {
+          "png": "person-select/frame-34.png",
+          "label": "open",
+          "duration_ms": 50
+        }
       ]
     },
     "location-select": {
-      "png": "static-png-set/location-select.png",
+      "gif": "location-select/location-select.gif",
       "hotspot_512": [
         84,
         164
@@ -2420,10 +2795,180 @@
       "hotspot_128": [
         21,
         41
+      ],
+      "frames": [
+        {
+          "png": "location-select/frame-01.png",
+          "label": "b0 open",
+          "duration_ms": 750
+        },
+        {
+          "png": "location-select/frame-02.png",
+          "label": "b-1 open",
+          "duration_ms": 55
+        },
+        {
+          "png": "location-select/frame-03.png",
+          "label": "b-3 open",
+          "duration_ms": 55
+        },
+        {
+          "png": "location-select/frame-04.png",
+          "label": "b-4 open",
+          "duration_ms": 65
+        },
+        {
+          "png": "location-select/frame-05.png",
+          "label": "b-3 open",
+          "duration_ms": 80
+        },
+        {
+          "png": "location-select/frame-06.png",
+          "label": "b-1 open",
+          "duration_ms": 60
+        },
+        {
+          "png": "location-select/frame-07.png",
+          "label": "b0 open",
+          "duration_ms": 55
+        },
+        {
+          "png": "location-select/frame-08.png",
+          "label": "b0 half",
+          "duration_ms": 55
+        },
+        {
+          "png": "location-select/frame-09.png",
+          "label": "b0 almo",
+          "duration_ms": 50
+        },
+        {
+          "png": "location-select/frame-10.png",
+          "label": "b0 clos",
+          "duration_ms": 67
+        },
+        {
+          "png": "location-select/frame-11.png",
+          "label": "b0 almo",
+          "duration_ms": 50
+        },
+        {
+          "png": "location-select/frame-12.png",
+          "label": "b0 half",
+          "duration_ms": 55
+        },
+        {
+          "png": "location-select/frame-13.png",
+          "label": "b0 open",
+          "duration_ms": 55
+        },
+        {
+          "png": "location-select/frame-14.png",
+          "label": "b0 open",
+          "duration_ms": 55
+        },
+        {
+          "png": "location-select/frame-15.png",
+          "label": "b0 open",
+          "duration_ms": 55
+        }
       ]
     },
-    "person-select": {
-      "png": "static-png-set/person-select.png",
+    "handwriting": {
+      "gif": "handwriting/handwriting.gif",
+      "hotspot_512": [
+        84,
+        160
+      ],
+      "hotspot_128": [
+        21,
+        40
+      ],
+      "frames": [
+        {
+          "png": "handwriting/frame-01.png",
+          "label": "half",
+          "duration_ms": 600
+        },
+        {
+          "png": "handwriting/frame-02.png",
+          "label": "half r-6",
+          "duration_ms": 55
+        },
+        {
+          "png": "handwriting/frame-03.png",
+          "label": "half r-12",
+          "duration_ms": 55
+        },
+        {
+          "png": "handwriting/frame-04.png",
+          "label": "half r-9",
+          "duration_ms": 55
+        },
+        {
+          "png": "handwriting/frame-05.png",
+          "label": "half r+3",
+          "duration_ms": 55
+        },
+        {
+          "png": "handwriting/frame-06.png",
+          "label": "half r-2",
+          "duration_ms": 55
+        },
+        {
+          "png": "handwriting/frame-07.png",
+          "label": "half",
+          "duration_ms": 55
+        },
+        {
+          "png": "handwriting/frame-08.png",
+          "label": "half",
+          "duration_ms": 550
+        },
+        {
+          "png": "handwriting/frame-09.png",
+          "label": "almo",
+          "duration_ms": 50
+        },
+        {
+          "png": "handwriting/frame-10.png",
+          "label": "clos",
+          "duration_ms": 85
+        },
+        {
+          "png": "handwriting/frame-11.png",
+          "label": "almo",
+          "duration_ms": 50
+        },
+        {
+          "png": "handwriting/frame-12.png",
+          "label": "half l+6",
+          "duration_ms": 55
+        },
+        {
+          "png": "handwriting/frame-13.png",
+          "label": "half l+12",
+          "duration_ms": 55
+        },
+        {
+          "png": "handwriting/frame-14.png",
+          "label": "half l+6",
+          "duration_ms": 55
+        },
+        {
+          "png": "handwriting/frame-15.png",
+          "label": "half l-2",
+          "duration_ms": 55
+        },
+        {
+          "png": "handwriting/frame-16.png",
+          "label": "half l+2",
+          "duration_ms": 55
+        }
+      ]
+    },
+    "alternate-select": {
+      "gif": "alternate-select/alternate-select.gif",
       "hotspot_512": [
         84,
         84
@@ -2431,7 +2976,178 @@
       "hotspot_128": [
         21,
         21
+      ],
+      "frames": [
+        {
+          "png": "alternate-select/frame-01.png",
+          "label": "rest",
+          "duration_ms": 1200
+        },
+        {
+          "png": "alternate-select/frame-02.png",
+          "label": "blink-half",
+          "duration_ms": 50
+        },
+        {
+          "png": "alternate-select/frame-03.png",
+          "label": "blink-almost",
+          "duration_ms": 50
+        },
+        {
+          "png": "alternate-select/frame-04.png",
+          "label": "blink-shut",
+          "duration_ms": 67
+        },
+        {
+          "png": "alternate-select/frame-05.png",
+          "label": "blink-open",
+          "duration_ms": 50
+        },
+        {
+          "png": "alternate-select/frame-06.png",
+          "label": "rest-2",
+          "duration_ms": 1200
+        },
+        {
+          "png": "alternate-select/frame-07.png",
+          "label": "ear-r-in",
+          "duration_ms": 50
+        },
+        {
+          "png": "alternate-select/frame-08.png",
+          "label": "ear-r-peak",
+          "duration_ms": 50
+        },
+        {
+          "png": "alternate-select/frame-09.png",
+          "label": "ear-r-hold",
+          "duration_ms": 67
+        },
+        {
+          "png": "alternate-select/frame-10.png",
+          "label": "ear-r-reb",
+          "duration_ms": 50
+        },
+        {
+          "png": "alternate-select/frame-11.png",
+          "label": "ear-r-damp",
+          "duration_ms": 50
+        },
+        {
+          "png": "alternate-select/frame-12.png",
+          "label": "ear-r-tail",
+          "duration_ms": 50
+        },
+        {
+          "png": "alternate-select/frame-13.png",
+          "label": "settle",
+          "duration_ms": 120
+        },
+        {
+          "png": "alternate-select/frame-14.png",
+          "label": "ear-l-in",
+          "duration_ms": 50
+        },
+        {
+          "png": "alternate-select/frame-15.png",
+          "label": "ear-l-peak",
+          "duration_ms": 50
+        },
+        {
+          "png": "alternate-select/frame-16.png",
+          "label": "ear-l-ease",
+          "duration_ms": 50
+        },
+        {
+          "png": "alternate-select/frame-17.png",
+          "label": "ear-l-reb",
+          "duration_ms": 50
+        },
+        {
+          "png": "alternate-select/frame-18.png",
+          "label": "ear-l-tail",
+          "duration_ms": 50
+        }
+      ]
+    },
+    "unavailable": {
+      "gif": "unavailable/unavailable.gif",
+      "hotspot_512": [
+        84,
+        84
+      ],
+      "hotspot_128": [
+        21,
+        21
+      ],
+      "frames": [
+        {
+          "png": "unavailable/frame-01.png",
+          "label": "x+0 open",
+          "duration_ms": 700
+        },
+        {
+          "png": "unavailable/frame-02.png",
+          "label": "x+0 half-",
+          "duration_ms": 50
+        },
+        {
+          "png": "unavailable/frame-03.png",
+          "label": "x-1 almos",
+          "duration_ms": 50
+        },
+        {
+          "png": "unavailable/frame-04.png",
+          "label": "x-2 close",
+          "duration_ms": 55
+        },
+        {
+          "png": "unavailable/frame-05.png",
+          "label": "x+2 close",
+          "duration_ms": 55
+        },
+        {
+          "png": "unavailable/frame-06.png",
+          "label": "x-2 close",
+          "duration_ms": 55
+        },
+        {
+          "png": "unavailable/frame-07.png",
+          "label": "x+1 close",
+          "duration_ms": 55
+        },
+        {
+          "png": "unavailable/frame-08.png",
+          "label": "x+0 close",
+          "duration_ms": 55
+        },
+        {
+          "png": "unavailable/frame-09.png",
+          "label": "x+0 close",
+          "duration_ms": 55
+        },
+        {
+          "png": "unavailable/frame-10.png",
+          "label": "x+0 close",
+          "duration_ms": 450
+        },
+        {
+          "png": "unavailable/frame-11.png",
+          "label": "x+0 close",
+          "duration_ms": 50
+        },
+        {
+          "png": "unavailable/frame-12.png",
+          "label": "x+0 almos",
+          "duration_ms": 50
+        },
+        {
+          "png": "unavailable/frame-13.png",
+          "label": "x+0 half-",
+          "duration_ms": 50
+        }
       ]
     }
-  }
+  },
+  "static": {}
 }

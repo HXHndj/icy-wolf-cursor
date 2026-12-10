@@ -1,8 +1,8 @@
-# Icy Wolf Cursor (v5.2.1) — icyの狼像素风动态鼠标指针
+# Icy Wolf Cursor (v5.2.2) — icyの狼像素风全动态鼠标指针
 
-> 救命！家人们谁懂啊😭我直接把绝世小可爱狼堡焊死在鼠标上了！冰蓝狼耳一抖一抖，还会墙边探头甩大尾巴、抱着笔记本哒哒敲键盘、害羞闭眼脸红、露小虎牙狂冒爱心💗！呜呜呜狼堡怎么能这么可爱，每天看桌面都要被萌化了！全套17态动态指针开源自取，快冲👉 https://github.com/HXHndj/icy-wolf-cursor
+> 救命！家人们谁懂啊😭我直接把绝世小可爱狼堡焊死在鼠标上了！冰蓝狼耳一抖一抖，还会墙边探头甩大尾巴、抱着笔记本哒哒敲键盘、害羞闭眼脸红、露小虎牙狂冒爱心💗！呜呜呜狼堡怎么能这么可爱，每天看桌面都要被萌化了！全套17态全动态指针开源自取，快冲👉 https://github.com/HXHndj/icy-wolf-cursor
 
-基于 icyの狼角色形象打造的 **Windows 像素风动态鼠标指针套装（v5.2.1）**，包含完整 17 态指针安装包、512×512 主体逐帧 PNG、透明循环 GIF、手工精修分层母版（耳朵 / 尾巴 / 眼部 / 敲键盘手部），以及 5 款 400×400 独立透明表情包 GIF。
+基于 icyの狼角色形象打造的 **Windows 像素风 17/17 全动态鼠标指针套装（v5.2.2）**，包含完整 17 个动态 `.ani` 指针安装包、512×512 主体逐帧 PNG、透明循环 GIF、手工精修分层母版（耳朵 / 尾巴 / 眼部 / 敲键盘手部），以及 5 款 400×400 独立透明表情包 GIF。
 
 <p align="center">
   <img src="emotes/探头.gif" width="140" alt="墙边探头" />
@@ -13,6 +13,16 @@
 </p>
 
 ---
+
+## ✨ v5.2.2 满配升级（全套 17/17 全动态 `.ani` 达成！）
+
+- **原 6 个静态指针全部升级为高帧率动态 `.ani`**，全套 17 态无一静态留白：
+  - **`Precision Select`（精确选择 `+`）**：复用旧 `Resize` 半睁专注盯屏 + 低频微缝眨眼 + 右耳 20 FPS 大晃（`+` 十字稳固不晃）。
+  - **`Person Select`（人员选择 👤）**：复用旧 `Text` 绝版丝滑渐变闭眼脸红 + 左右耳弹性轻颤。
+  - **`Location Select`（位置选择 📍）**：好奇翘耳 + 四阶丝滑眨眼 + 📍 定位针轻弹。
+  - **`Handwriting`（手写 ✏️）**：半睁专注盯屏 + 眨眼晃耳（✏️ 画笔稳固不晃）。
+  - **`Alternate Select`（候选选择 ↑）**：自然四阶丝滑眨眼 + 左右耳交替弹性大晃耳（↑ 箭头稳固）。
+  - **`Unavailable`（不可用 🚫）**：睁眼 → 害羞闭眼粉颊 + 双耳交替轻颤 + 🚫 轻晃“不行哦”。
 
 ## ✨ v5.2.1 精修更新
 
@@ -33,12 +43,12 @@
   - 同步搭载 **Live2D 三段弹性甩尾** 与左上角 `I .` / `I ..` / `I ...` 冰晶打字点循环，全帧人物与笔记本 **0 像素晃动**。
 - **继承 v5.1.1 全部精修特性**：
   - 手工精修三层耳朵母版 + 20 FPS 弹性大晃耳（`Normal Select` / `Link` / `Work` / `Busy` / `Help Select` / `Move`）。
-  - 全套 **11 个动态指针（`.ani`，内嵌 96/64/48/32 多分辨率无损 32 位 DIB）** + **6 个静态指针（`.cur`，内嵌 128/96/64/48/32 全档位多分辨率 DIB）**。
+  - 全套 **17/17 全动态指针（全部为 `.ani`，内嵌 96/64/48/32 多分辨率无损 32 位 DIB）**。
   - 15 个常用态统一等比热点，切换零跳动；所有动态指针单步时长均 `≤ 117ms`（`≤ 7 jiffies`），杜绝 Windows 冷启动延迟；透明像素 RGB 归零，杜绝缩放黑边。
 
 ---
 
-## 🎬 动态指针预览
+## 🎬 全套 17 态动态指针预览
 
 | Normal | Link | Text (v5.2.1) | Work | Busy | Help | Move |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
@@ -48,27 +58,31 @@
 | :---: | :---: | :---: | :---: |
 | <img src="frames/vertical-resize/vertical-resize.gif" width="96" /> | <img src="frames/horizontal-resize/horizontal-resize.gif" width="96" /> | <img src="frames/diagonal-resize-nw-se/diagonal-resize-nw-se.gif" width="96" /> | <img src="frames/diagonal-resize-ne-sw/diagonal-resize-ne-sw.gif" width="96" /> |
 
+| Precision (v5.2.2) | Person (v5.2.2) | Location (v5.2.2) | Handwriting (v5.2.2) | Alternate (v5.2.2) | Unavailable (v5.2.2) |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| <img src="frames/precision-select/precision-select.gif" width="96" /> | <img src="frames/person-select/person-select.gif" width="96" /> | <img src="frames/location-select/location-select.gif" width="96" /> | <img src="frames/handwriting/handwriting.gif" width="96" /> | <img src="frames/alternate-select/alternate-select.gif" width="96" /> | <img src="frames/unavailable/unavailable.gif" width="96" /> |
+
 ### 全套 17 态总览
 
-![Icy Wolf v5.2.1 17态静态总览](frames/v5.2.1-static-preview.jpg)
+![Icy Wolf v5.2.2 17态静态总览](frames/v5.2.2-static-preview.jpg)
 
 ### 动态关键帧一览
 
-![Icy Wolf v5.2.1 动态关键帧总览](frames/v5.2.1-frames-sheet.jpg)
+![Icy Wolf v5.2.2 动态关键帧总览](frames/v5.2.2-frames-sheet.jpg)
 
 ---
 
 ## 📦 Windows 安装方法
 
-1. 在 [Releases 页面](https://github.com/HXHndj/icy-wolf-cursor/releases) 或仓库内下载并解压 [release/icy-wolf-v5.2.1.zip](release/icy-wolf-v5.2.1.zip)（也可直接下载 [release/icy-wolf-v5.2.1/](release/icy-wolf-v5.2.1/) 文件夹）。
+1. 在 [Releases 页面](https://github.com/HXHndj/icy-wolf-cursor/releases) 或仓库内下载并解压 [release/icy-wolf-v5.2.2.zip](release/icy-wolf-v5.2.2.zip)（也可直接下载 [release/icy-wolf-v5.2.2/](release/icy-wolf-v5.2.2/) 文件夹）。
 2. 右键点击文件夹内的 `右键选择安装.inf`（可参考包内附带的 `安装第一步.png` 与 `安装第二步.png`）：
    - **Windows 10**：右键菜单直接点击 **「安装」**。
    - **Windows 11**：右键 → **「显示更多选项」** → **「安装」**。
 3. 弹出管理员权限确认窗口时点击 **「是」**。
 4. 安装完成后会自动打开「鼠标属性 - 指针」窗口（如未自动打开，按 `Win + R` 输入 `main.cpl` 回车并切到「指针」选项卡）。
-5. 在 **「方案」** 下拉菜单中选择 **`Icy Wolf v5.2.1`**，点击 **「应用」 → 「确定」** 即可生效。
+5. 在 **「方案」** 下拉菜单中选择 **`Icy Wolf v5.2.2`**，点击 **「应用」 → 「确定」** 即可生效。
 
-> 卸载 / 恢复默认：在「鼠标属性 → 指针 → 方案」切回「Windows 默认」即可；如需清理文件可删除 `C:\Windows\Cursors\IcyWolfV5_2_1`。
+> 卸载 / 恢复默认：在「鼠标属性 → 指针 → 方案」切回「Windows 默认」即可；如需清理文件可删除 `C:\Windows\Cursors\IcyWolfV5_2_2`。
 
 ---
 
@@ -83,12 +97,12 @@ icy-wolf-cursor/
 │   ├── tail-layers/              # 独立尾巴母版（tail-neutral-01.png）
 │   ├── peek-layers/              # v5.2 墙边探头 7 态精修前景母版（1254×1254 PNG）
 │   └── typing-layers/            # v5.2 敲笔记本精修空键盘基底 + 独立左右手 6 态透明层
-├── frames/                       # 指针主体逐帧 PNG 与透明循环 GIF（v5.2.1）
-│   ├── static-png-set/           # 全套 17 个静态 512×512 PNG
-│   ├── <11 个动态指针目录>/       # 各指针 512×512 逐帧 PNG + 160×160 透明循环 GIF
-│   ├── v5.2.1-preview.html       # 离线深/浅双背景交互预览页
-│   ├── v5.2.1-frames-sheet.jpg   # 动态关键帧总览图
-│   └── v5.2.1-static-preview.jpg # 17 态静态总览图
+├── frames/                       # 指针主体逐帧 PNG 与透明循环 GIF（v5.2.2，17/17 全动态）
+│   ├── static-png-set/           # 全套 17 个静态首帧 512×512 PNG
+│   ├── <17 个动态指针目录>/       # 各指针 512×512 逐帧 PNG + 160×160 透明循环 GIF
+│   ├── v5.2.2-preview.html       # 离线深/浅双背景交互预览页
+│   ├── v5.2.2-frames-sheet.jpg   # 17 态动态关键帧总览图
+│   └── v5.2.2-static-preview.jpg # 17 态静态总览图
 ├── emotes/                       # 独立透明循环表情 GIF（400×400，无指针箭头）
 │   ├── 探头.gif
 │   ├── 敲笔记本.gif
@@ -97,6 +111,6 @@ icy-wolf-cursor/
 │   ├── 闭眼脸红.gif
 │   └── emotes-preview.html
 └── release/                      # Windows 指针安装包
-    ├── icy-wolf-v5.2.1/          # 11 .ani + 6 .cur + 右键选择安装.inf + 安装说明与步骤图
-    └── icy-wolf-v5.2.1.zip       # 一键下载压缩包
+    ├── icy-wolf-v5.2.2/          # 17/17 全动态 .ani + 右键选择安装.inf + 安装说明与步骤图
+    └── icy-wolf-v5.2.2.zip       # 一键下载压缩包
 ```
