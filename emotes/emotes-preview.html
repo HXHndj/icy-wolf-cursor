@@ -1,51 +1,58 @@
 <!doctype html>
 <html lang="zh-CN">
 <head>
-<meta charset="utf-8" />
-<title>Icy Wolf v5.1.1 表情 GIF 预览（面部精修丝滑版）</title>
+<meta charset="utf-8">
+<title>Icy Wolf v5.2 独立透明表情包预览</title>
 <style>
-  body { font-family: "Segoe UI", "Microsoft YaHei", sans-serif; background: #eef3f9; color: #1f2739; margin: 28px; }
-  h1 { margin: 0 0 6px; font-size: 22px; }
-  p.sub { margin: 0 0 22px; color: #52607a; font-size: 14px; }
-  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 20px; max-width: 1120px; }
-  .card { background: #fff; border-radius: 16px; padding: 18px; box-shadow: 0 4px 16px rgba(24,34,64,0.08); }
-  .card h2 { margin: 0 0 12px; font-size: 17px; }
-  .stages { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
-  .box { display: flex; align-items: center; justify-content: center; border-radius: 12px; padding: 12px; }
-  .light { background: #f7fafe; border: 1px solid #e1e9f4; }
-  .dark { background: #22293a; }
-  .box img { width: 140px; height: 140px; }
-  .meta { margin-top: 10px; font-size: 12px; color: #61708c; }
+  body { font-family: "Segoe UI", "Microsoft YaHei", sans-serif; background: #eef3f9; color: #1f2739; margin: 0; padding: 24px; }
+  h1 { margin: 0 0 18px; font-size: 22px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(380px, 1fr)); gap: 18px; }
+  .card { background: #fff; border-radius: 14px; padding: 16px; box-shadow: 0 2px 10px rgba(24,34,64,0.06); }
+  .stage { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+  .box { display: flex; align-items: center; justify-content: center; border-radius: 10px; height: 220px; }
+  .box.light { background: #f6f9fd; border: 1px solid #e3ebf5; }
+  .box.dark { background: #263042; }
+  img { width: 200px; height: 200px; }
+  .title { font-weight: 600; font-size: 14px; margin-top: 10px; }
 </style>
 </head>
 <body>
-  <h1>Icy Wolf v5.1.1 独立表情 GIF 预览（面部精修丝滑版）</h1>
-  <p class="sub">400×400 透明循环 GIF · 精修六态面部与耳朵前景母版 + 微缝眼丝滑眨眼 + 18~20 FPS 弹性晃耳过渡</p>
+  <h1>Icy Wolf v5.2 独立透明表情包（5 款）</h1>
   <div class="grid">
-    <div class="card">
-      <h2>冒爱心</h2>
-      <div class="stages">
-        <div class="box light"><img src="冒爱心.gif" alt="冒爱心"></div>
-        <div class="box dark"><img src="冒爱心.gif" alt="冒爱心"></div>
-      </div>
-      <div class="meta">冒爱心.gif · 24 帧 · 1320 ms/轮 · 18FPS 双耳大弹跳（±16.5°）+ 连续平滑爱心</div>
-    </div>
-    <div class="card">
-      <h2>眨眼</h2>
-      <div class="stages">
-        <div class="box light"><img src="眨眼.gif" alt="眨眼"></div>
-        <div class="box dark"><img src="眨眼.gif" alt="眨眼"></div>
-      </div>
-      <div class="meta">眨眼.gif · 18 帧 · 3054 ms/轮 · 4 阶丝滑眨眼（含微缝眼）+ 20FPS 弹性甩耳</div>
-    </div>
-    <div class="card">
-      <h2>闭眼脸红</h2>
-      <div class="stages">
-        <div class="box light"><img src="闭眼脸红.gif" alt="闭眼脸红"></div>
-        <div class="box dark"><img src="闭眼脸红.gif" alt="闭眼脸红"></div>
-      </div>
-      <div class="meta">闭眼脸红.gif · 19 帧 · 2640 ms/轮 · 渐进害羞粉颊 + 20FPS 弹性轻颤晃耳</div>
-    </div>
-  </div>
+        <div class="card">
+          <div class="stage">
+            <div class="box light"><img src="探头.gif" alt="墙边探头 [v5.2]"></div>
+            <div class="box dark"><img src="探头.gif" alt="墙边探头 [v5.2]"></div>
+          </div>
+          <div class="title">墙边探头 [v5.2]</div>
+        </div>
+        <div class="card">
+          <div class="stage">
+            <div class="box light"><img src="敲笔记本.gif" alt="敲笔记本 [v5.2]"></div>
+            <div class="box dark"><img src="敲笔记本.gif" alt="敲笔记本 [v5.2]"></div>
+          </div>
+          <div class="title">敲笔记本 [v5.2]</div>
+        </div>
+        <div class="card">
+          <div class="stage">
+            <div class="box light"><img src="眨眼.gif" alt="日常眨眼"></div>
+            <div class="box dark"><img src="眨眼.gif" alt="日常眨眼"></div>
+          </div>
+          <div class="title">日常眨眼</div>
+        </div>
+        <div class="card">
+          <div class="stage">
+            <div class="box light"><img src="闭眼脸红.gif" alt="闭眼脸红"></div>
+            <div class="box dark"><img src="闭眼脸红.gif" alt="闭眼脸红"></div>
+          </div>
+          <div class="title">闭眼脸红</div>
+        </div>
+        <div class="card">
+          <div class="stage">
+            <div class="box light"><img src="冒爱心.gif" alt="冒爱心 Wink"></div>
+            <div class="box dark"><img src="冒爱心.gif" alt="冒爱心 Wink"></div>
+          </div>
+          <div class="title">冒爱心 Wink</div>
+        </div></div>
 </body>
 </html>

@@ -1,5 +1,5 @@
 {
-  "version": "v5.1.1",
+  "version": "v5.2",
   "png_size": [
     512,
     512
@@ -15,14 +15,6 @@
   "anchor_128": [
     21,
     21
-  ],
-  "portrait_size": [
-    352,
-    355
-  ],
-  "portrait_pos": [
-    158,
-    154
   ],
   "animated": {
     "normal-select": {
@@ -274,163 +266,243 @@
       "frames": [
         {
           "png": "text-select/frame-01.png",
-          "label": "d0",
-          "duration_ms": 200
+          "label": "d0-ud",
+          "duration_ms": 50
         },
         {
           "png": "text-select/frame-02.png",
-          "label": "d1p",
+          "label": "d0-ud",
           "duration_ms": 50
         },
         {
           "png": "text-select/frame-03.png",
-          "label": "d1",
-          "duration_ms": 150
+          "label": "d0-mm",
+          "duration_ms": 50
         },
         {
           "png": "text-select/frame-04.png",
-          "label": "d2p",
+          "label": "d0-du",
           "duration_ms": 50
         },
         {
           "png": "text-select/frame-05.png",
-          "label": "d2",
-          "duration_ms": 150
+          "label": "d1-du",
+          "duration_ms": 50
         },
         {
           "png": "text-select/frame-06.png",
-          "label": "d3p",
+          "label": "d1-mm",
           "duration_ms": 50
         },
         {
           "png": "text-select/frame-07.png",
-          "label": "d3",
+          "label": "d1-ud",
           "duration_ms": 50
         },
         {
           "png": "text-select/frame-08.png",
-          "label": "d3-half",
+          "label": "d1-ud",
           "duration_ms": 50
         },
         {
           "png": "text-select/frame-09.png",
-          "label": "d3-almo",
+          "label": "d2-mm",
           "duration_ms": 50
         },
         {
           "png": "text-select/frame-10.png",
-          "label": "d0-clos",
+          "label": "d2-du",
           "duration_ms": 50
         },
         {
           "png": "text-select/frame-11.png",
-          "label": "d0-clos",
+          "label": "d2-du",
           "duration_ms": 50
         },
         {
           "png": "text-select/frame-12.png",
-          "label": "d0-clos",
-          "duration_ms": 100
+          "label": "d2-mm",
+          "duration_ms": 50
         },
         {
           "png": "text-select/frame-13.png",
-          "label": "d1p-clos",
+          "label": "d3-ud",
           "duration_ms": 50
         },
         {
           "png": "text-select/frame-14.png",
-          "label": "d1-clos",
-          "duration_ms": 100
+          "label": "d3-ud",
+          "duration_ms": 50
         },
         {
           "png": "text-select/frame-15.png",
-          "label": "d1-clos",
+          "label": "d3-mm",
           "duration_ms": 50
         },
         {
           "png": "text-select/frame-16.png",
-          "label": "d2p-clos",
+          "label": "d3-du",
           "duration_ms": 50
         },
         {
           "png": "text-select/frame-17.png",
-          "label": "d2-clos",
+          "label": "d0-du",
           "duration_ms": 50
         },
         {
           "png": "text-select/frame-18.png",
-          "label": "d2-clos",
+          "label": "d0-mm",
           "duration_ms": 50
         },
         {
           "png": "text-select/frame-19.png",
-          "label": "d2-clos",
+          "label": "d0-ud",
           "duration_ms": 50
         },
         {
           "png": "text-select/frame-20.png",
-          "label": "d3p-clos",
+          "label": "d0-ud",
           "duration_ms": 50
         },
         {
           "png": "text-select/frame-21.png",
-          "label": "d3-clos",
-          "duration_ms": 150
+          "label": "d1-md",
+          "duration_ms": 50
         },
         {
           "png": "text-select/frame-22.png",
-          "label": "d0-clos",
-          "duration_ms": 200
+          "label": "d1-dm",
+          "duration_ms": 50
         },
         {
           "png": "text-select/frame-23.png",
-          "label": "d1p-clos",
+          "label": "d1-dm",
           "duration_ms": 50
         },
         {
           "png": "text-select/frame-24.png",
-          "label": "d1-clos",
+          "label": "d1-mm",
           "duration_ms": 50
         },
         {
           "png": "text-select/frame-25.png",
-          "label": "d1-clos",
+          "label": "d2-dd",
           "duration_ms": 50
         },
         {
           "png": "text-select/frame-26.png",
-          "label": "d1-clos",
+          "label": "d2-dd",
           "duration_ms": 50
         },
         {
           "png": "text-select/frame-27.png",
-          "label": "d2p-clos",
+          "label": "d2-dd",
           "duration_ms": 50
         },
         {
           "png": "text-select/frame-28.png",
-          "label": "d2-clos",
+          "label": "d2-mm",
           "duration_ms": 50
         },
         {
           "png": "text-select/frame-29.png",
-          "label": "d2-clos",
+          "label": "d3-uu",
           "duration_ms": 50
         },
         {
           "png": "text-select/frame-30.png",
-          "label": "d2-almo",
+          "label": "d3-uu",
           "duration_ms": 50
         },
         {
           "png": "text-select/frame-31.png",
-          "label": "d3p-half",
+          "label": "d3-ud",
           "duration_ms": 50
         },
         {
           "png": "text-select/frame-32.png",
-          "label": "d3",
-          "duration_ms": 150
+          "label": "d3-ud",
+          "duration_ms": 50
+        },
+        {
+          "png": "text-select/frame-33.png",
+          "label": "d0-mm",
+          "duration_ms": 50
+        },
+        {
+          "png": "text-select/frame-34.png",
+          "label": "d0-du",
+          "duration_ms": 50
+        },
+        {
+          "png": "text-select/frame-35.png",
+          "label": "d0-du",
+          "duration_ms": 50
+        },
+        {
+          "png": "text-select/frame-36.png",
+          "label": "d0-mm",
+          "duration_ms": 50
+        },
+        {
+          "png": "text-select/frame-37.png",
+          "label": "d1-ud",
+          "duration_ms": 50
+        },
+        {
+          "png": "text-select/frame-38.png",
+          "label": "d1-ud",
+          "duration_ms": 50
+        },
+        {
+          "png": "text-select/frame-39.png",
+          "label": "d1-mm",
+          "duration_ms": 50
+        },
+        {
+          "png": "text-select/frame-40.png",
+          "label": "d1-du",
+          "duration_ms": 50
+        },
+        {
+          "png": "text-select/frame-41.png",
+          "label": "d2-du",
+          "duration_ms": 50
+        },
+        {
+          "png": "text-select/frame-42.png",
+          "label": "d2-mm",
+          "duration_ms": 50
+        },
+        {
+          "png": "text-select/frame-43.png",
+          "label": "d2-um",
+          "duration_ms": 50
+        },
+        {
+          "png": "text-select/frame-44.png",
+          "label": "d2-um",
+          "duration_ms": 50
+        },
+        {
+          "png": "text-select/frame-45.png",
+          "label": "d3-uu",
+          "duration_ms": 50
+        },
+        {
+          "png": "text-select/frame-46.png",
+          "label": "d3-uu",
+          "duration_ms": 50
+        },
+        {
+          "png": "text-select/frame-47.png",
+          "label": "d3-um",
+          "duration_ms": 50
+        },
+        {
+          "png": "text-select/frame-48.png",
+          "label": "d3-ud",
+          "duration_ms": 50
         }
       ]
     },
@@ -1134,362 +1206,282 @@
       "frames": [
         {
           "png": "vertical-resize/frame-01.png",
-          "label": "e0",
+          "label": "e0-open",
           "duration_ms": 50
         },
         {
           "png": "vertical-resize/frame-02.png",
-          "label": "e0",
+          "label": "e0-open",
           "duration_ms": 50
         },
         {
           "png": "vertical-resize/frame-03.png",
-          "label": "e3",
+          "label": "e3-open",
           "duration_ms": 50
         },
         {
           "png": "vertical-resize/frame-04.png",
-          "label": "e6",
+          "label": "e6-open",
           "duration_ms": 50
         },
         {
           "png": "vertical-resize/frame-05.png",
-          "label": "e7",
+          "label": "e7-open",
           "duration_ms": 50
         },
         {
           "png": "vertical-resize/frame-06.png",
-          "label": "e7",
+          "label": "e7-open",
           "duration_ms": 50
         },
         {
           "png": "vertical-resize/frame-07.png",
-          "label": "e7",
+          "label": "e7-open",
           "duration_ms": 50
         },
         {
           "png": "vertical-resize/frame-08.png",
-          "label": "e7",
+          "label": "e7-open",
           "duration_ms": 50
         },
         {
           "png": "vertical-resize/frame-09.png",
-          "label": "e7",
+          "label": "e7-open",
           "duration_ms": 50
         },
         {
           "png": "vertical-resize/frame-10.png",
-          "label": "e7",
+          "label": "e7-half",
           "duration_ms": 50
         },
         {
           "png": "vertical-resize/frame-11.png",
-          "label": "e7",
+          "label": "e7-almo",
           "duration_ms": 50
         },
         {
           "png": "vertical-resize/frame-12.png",
-          "label": "e7",
+          "label": "e7-clos",
           "duration_ms": 50
         },
         {
           "png": "vertical-resize/frame-13.png",
-          "label": "e7",
+          "label": "e7-clos",
           "duration_ms": 50
         },
         {
           "png": "vertical-resize/frame-14.png",
-          "label": "e7-r-8",
+          "label": "e7-almo",
           "duration_ms": 50
         },
         {
           "png": "vertical-resize/frame-15.png",
-          "label": "e4-r-14",
+          "label": "e7-half",
           "duration_ms": 50
         },
         {
           "png": "vertical-resize/frame-16.png",
-          "label": "e1-r-16",
+          "label": "e7-open",
           "duration_ms": 50
         },
         {
           "png": "vertical-resize/frame-17.png",
-          "label": "e0-r-12",
+          "label": "e4-open",
           "duration_ms": 50
         },
         {
           "png": "vertical-resize/frame-18.png",
-          "label": "e0-r+4",
+          "label": "e1-open",
           "duration_ms": 50
         },
         {
           "png": "vertical-resize/frame-19.png",
-          "label": "e0-r-4",
+          "label": "e0-open",
           "duration_ms": 50
         },
         {
           "png": "vertical-resize/frame-20.png",
-          "label": "e0-r-2",
+          "label": "e0-open",
           "duration_ms": 50
         },
         {
           "png": "vertical-resize/frame-21.png",
-          "label": "e0",
+          "label": "e0-open",
           "duration_ms": 50
         },
         {
           "png": "vertical-resize/frame-22.png",
-          "label": "e0",
+          "label": "e0-open",
           "duration_ms": 50
         },
         {
           "png": "vertical-resize/frame-23.png",
-          "label": "e0",
+          "label": "e0-open",
           "duration_ms": 50
         },
         {
           "png": "vertical-resize/frame-24.png",
-          "label": "e0",
+          "label": "e0-open",
           "duration_ms": 50
         },
         {
           "png": "vertical-resize/frame-25.png",
-          "label": "e0",
+          "label": "e0-half",
           "duration_ms": 50
         },
         {
           "png": "vertical-resize/frame-26.png",
-          "label": "e0",
+          "label": "e0-smil",
           "duration_ms": 50
         },
         {
           "png": "vertical-resize/frame-27.png",
-          "label": "e3",
+          "label": "e0-smil",
           "duration_ms": 50
         },
         {
           "png": "vertical-resize/frame-28.png",
-          "label": "e6",
+          "label": "e0-smil",
           "duration_ms": 50
         },
         {
           "png": "vertical-resize/frame-29.png",
-          "label": "e7",
+          "label": "e0-smil",
           "duration_ms": 50
         },
         {
           "png": "vertical-resize/frame-30.png",
-          "label": "e7",
+          "label": "e0-smil",
           "duration_ms": 50
         },
         {
           "png": "vertical-resize/frame-31.png",
-          "label": "e7",
+          "label": "e3-smil",
           "duration_ms": 50
         },
         {
           "png": "vertical-resize/frame-32.png",
-          "label": "e7",
+          "label": "e6-smil",
           "duration_ms": 50
         },
         {
           "png": "vertical-resize/frame-33.png",
-          "label": "e7",
+          "label": "e7-smil",
           "duration_ms": 50
         },
         {
           "png": "vertical-resize/frame-34.png",
-          "label": "e7",
+          "label": "e7-smil",
           "duration_ms": 50
         },
         {
           "png": "vertical-resize/frame-35.png",
-          "label": "e7",
+          "label": "e7-smil",
           "duration_ms": 50
         },
         {
           "png": "vertical-resize/frame-36.png",
-          "label": "e7",
+          "label": "e7-smil",
           "duration_ms": 50
         },
         {
           "png": "vertical-resize/frame-37.png",
-          "label": "e7-ac",
+          "label": "e7-smil",
           "duration_ms": 50
         },
         {
           "png": "vertical-resize/frame-38.png",
-          "label": "e7-cl",
+          "label": "e7-smil",
           "duration_ms": 50
         },
         {
           "png": "vertical-resize/frame-39.png",
-          "label": "e4-cl",
+          "label": "e7-smil",
           "duration_ms": 50
         },
         {
           "png": "vertical-resize/frame-40.png",
-          "label": "e1-ac",
+          "label": "e7-smil",
           "duration_ms": 50
         },
         {
           "png": "vertical-resize/frame-41.png",
-          "label": "e0",
+          "label": "e7-smil",
           "duration_ms": 50
         },
         {
           "png": "vertical-resize/frame-42.png",
-          "label": "e0",
+          "label": "e7-smil",
           "duration_ms": 50
         },
         {
           "png": "vertical-resize/frame-43.png",
-          "label": "e0",
+          "label": "e7-smil",
           "duration_ms": 50
         },
         {
           "png": "vertical-resize/frame-44.png",
-          "label": "e0",
+          "label": "e7-smil",
           "duration_ms": 50
         },
         {
           "png": "vertical-resize/frame-45.png",
-          "label": "e0",
+          "label": "e4-smil",
           "duration_ms": 50
         },
         {
           "png": "vertical-resize/frame-46.png",
-          "label": "e0",
+          "label": "e1-smil",
           "duration_ms": 50
         },
         {
           "png": "vertical-resize/frame-47.png",
-          "label": "e0",
+          "label": "e0-smil",
           "duration_ms": 50
         },
         {
           "png": "vertical-resize/frame-48.png",
-          "label": "e0",
+          "label": "e0-half",
           "duration_ms": 50
         },
         {
           "png": "vertical-resize/frame-49.png",
-          "label": "e0",
+          "label": "e0-half",
           "duration_ms": 50
         },
         {
           "png": "vertical-resize/frame-50.png",
-          "label": "e0-r-8",
+          "label": "e0-open",
           "duration_ms": 50
         },
         {
           "png": "vertical-resize/frame-51.png",
-          "label": "e3-r-14",
+          "label": "e0-open",
           "duration_ms": 50
         },
         {
           "png": "vertical-resize/frame-52.png",
-          "label": "e6-r-16",
+          "label": "e0-open",
           "duration_ms": 50
         },
         {
           "png": "vertical-resize/frame-53.png",
-          "label": "e7-r-12",
+          "label": "e0-open",
           "duration_ms": 50
         },
         {
           "png": "vertical-resize/frame-54.png",
-          "label": "e7-r+4",
+          "label": "e0-open",
           "duration_ms": 50
         },
         {
           "png": "vertical-resize/frame-55.png",
-          "label": "e7-r-4",
+          "label": "e0-open",
           "duration_ms": 50
         },
         {
           "png": "vertical-resize/frame-56.png",
-          "label": "e7-r-2",
-          "duration_ms": 50
-        },
-        {
-          "png": "vertical-resize/frame-57.png",
-          "label": "e7",
-          "duration_ms": 50
-        },
-        {
-          "png": "vertical-resize/frame-58.png",
-          "label": "e7",
-          "duration_ms": 50
-        },
-        {
-          "png": "vertical-resize/frame-59.png",
-          "label": "e7",
-          "duration_ms": 50
-        },
-        {
-          "png": "vertical-resize/frame-60.png",
-          "label": "e7",
-          "duration_ms": 50
-        },
-        {
-          "png": "vertical-resize/frame-61.png",
-          "label": "e7",
-          "duration_ms": 50
-        },
-        {
-          "png": "vertical-resize/frame-62.png",
-          "label": "e7",
-          "duration_ms": 50
-        },
-        {
-          "png": "vertical-resize/frame-63.png",
-          "label": "e4",
-          "duration_ms": 50
-        },
-        {
-          "png": "vertical-resize/frame-64.png",
-          "label": "e1",
-          "duration_ms": 50
-        },
-        {
-          "png": "vertical-resize/frame-65.png",
-          "label": "e0",
-          "duration_ms": 50
-        },
-        {
-          "png": "vertical-resize/frame-66.png",
-          "label": "e0",
-          "duration_ms": 50
-        },
-        {
-          "png": "vertical-resize/frame-67.png",
-          "label": "e0",
-          "duration_ms": 50
-        },
-        {
-          "png": "vertical-resize/frame-68.png",
-          "label": "e0",
-          "duration_ms": 50
-        },
-        {
-          "png": "vertical-resize/frame-69.png",
-          "label": "e0",
-          "duration_ms": 50
-        },
-        {
-          "png": "vertical-resize/frame-70.png",
-          "label": "e0",
-          "duration_ms": 50
-        },
-        {
-          "png": "vertical-resize/frame-71.png",
-          "label": "e0",
-          "duration_ms": 50
-        },
-        {
-          "png": "vertical-resize/frame-72.png",
-          "label": "e0",
+          "label": "e0-open",
           "duration_ms": 50
         }
       ]
@@ -1507,362 +1499,282 @@
       "frames": [
         {
           "png": "horizontal-resize/frame-01.png",
-          "label": "e0",
+          "label": "e0-open",
           "duration_ms": 50
         },
         {
           "png": "horizontal-resize/frame-02.png",
-          "label": "e0",
+          "label": "e0-open",
           "duration_ms": 50
         },
         {
           "png": "horizontal-resize/frame-03.png",
-          "label": "e3",
+          "label": "e3-open",
           "duration_ms": 50
         },
         {
           "png": "horizontal-resize/frame-04.png",
-          "label": "e6",
+          "label": "e6-open",
           "duration_ms": 50
         },
         {
           "png": "horizontal-resize/frame-05.png",
-          "label": "e7",
+          "label": "e7-open",
           "duration_ms": 50
         },
         {
           "png": "horizontal-resize/frame-06.png",
-          "label": "e7",
+          "label": "e7-open",
           "duration_ms": 50
         },
         {
           "png": "horizontal-resize/frame-07.png",
-          "label": "e7",
+          "label": "e7-open",
           "duration_ms": 50
         },
         {
           "png": "horizontal-resize/frame-08.png",
-          "label": "e7",
+          "label": "e7-open",
           "duration_ms": 50
         },
         {
           "png": "horizontal-resize/frame-09.png",
-          "label": "e7",
+          "label": "e7-open",
           "duration_ms": 50
         },
         {
           "png": "horizontal-resize/frame-10.png",
-          "label": "e7",
+          "label": "e7-half",
           "duration_ms": 50
         },
         {
           "png": "horizontal-resize/frame-11.png",
-          "label": "e7",
+          "label": "e7-almo",
           "duration_ms": 50
         },
         {
           "png": "horizontal-resize/frame-12.png",
-          "label": "e7",
+          "label": "e7-clos",
           "duration_ms": 50
         },
         {
           "png": "horizontal-resize/frame-13.png",
-          "label": "e7",
+          "label": "e7-clos",
           "duration_ms": 50
         },
         {
           "png": "horizontal-resize/frame-14.png",
-          "label": "e7-r-8",
+          "label": "e7-almo",
           "duration_ms": 50
         },
         {
           "png": "horizontal-resize/frame-15.png",
-          "label": "e4-r-14",
+          "label": "e7-half",
           "duration_ms": 50
         },
         {
           "png": "horizontal-resize/frame-16.png",
-          "label": "e1-r-16",
+          "label": "e7-open",
           "duration_ms": 50
         },
         {
           "png": "horizontal-resize/frame-17.png",
-          "label": "e0-r-12",
+          "label": "e4-open",
           "duration_ms": 50
         },
         {
           "png": "horizontal-resize/frame-18.png",
-          "label": "e0-r+4",
+          "label": "e1-open",
           "duration_ms": 50
         },
         {
           "png": "horizontal-resize/frame-19.png",
-          "label": "e0-r-4",
+          "label": "e0-open",
           "duration_ms": 50
         },
         {
           "png": "horizontal-resize/frame-20.png",
-          "label": "e0-r-2",
+          "label": "e0-open",
           "duration_ms": 50
         },
         {
           "png": "horizontal-resize/frame-21.png",
-          "label": "e0",
+          "label": "e0-open",
           "duration_ms": 50
         },
         {
           "png": "horizontal-resize/frame-22.png",
-          "label": "e0",
+          "label": "e0-open",
           "duration_ms": 50
         },
         {
           "png": "horizontal-resize/frame-23.png",
-          "label": "e0",
+          "label": "e0-open",
           "duration_ms": 50
         },
         {
           "png": "horizontal-resize/frame-24.png",
-          "label": "e0",
+          "label": "e0-open",
           "duration_ms": 50
         },
         {
           "png": "horizontal-resize/frame-25.png",
-          "label": "e0",
+          "label": "e0-half",
           "duration_ms": 50
         },
         {
           "png": "horizontal-resize/frame-26.png",
-          "label": "e0",
+          "label": "e0-smil",
           "duration_ms": 50
         },
         {
           "png": "horizontal-resize/frame-27.png",
-          "label": "e3",
+          "label": "e0-smil",
           "duration_ms": 50
         },
         {
           "png": "horizontal-resize/frame-28.png",
-          "label": "e6",
+          "label": "e0-smil",
           "duration_ms": 50
         },
         {
           "png": "horizontal-resize/frame-29.png",
-          "label": "e7",
+          "label": "e0-smil",
           "duration_ms": 50
         },
         {
           "png": "horizontal-resize/frame-30.png",
-          "label": "e7",
+          "label": "e0-smil",
           "duration_ms": 50
         },
         {
           "png": "horizontal-resize/frame-31.png",
-          "label": "e7",
+          "label": "e3-smil",
           "duration_ms": 50
         },
         {
           "png": "horizontal-resize/frame-32.png",
-          "label": "e7",
+          "label": "e6-smil",
           "duration_ms": 50
         },
         {
           "png": "horizontal-resize/frame-33.png",
-          "label": "e7",
+          "label": "e7-smil",
           "duration_ms": 50
         },
         {
           "png": "horizontal-resize/frame-34.png",
-          "label": "e7",
+          "label": "e7-smil",
           "duration_ms": 50
         },
         {
           "png": "horizontal-resize/frame-35.png",
-          "label": "e7",
+          "label": "e7-smil",
           "duration_ms": 50
         },
         {
           "png": "horizontal-resize/frame-36.png",
-          "label": "e7",
+          "label": "e7-smil",
           "duration_ms": 50
         },
         {
           "png": "horizontal-resize/frame-37.png",
-          "label": "e7-ac",
+          "label": "e7-smil",
           "duration_ms": 50
         },
         {
           "png": "horizontal-resize/frame-38.png",
-          "label": "e7-cl",
+          "label": "e7-smil",
           "duration_ms": 50
         },
         {
           "png": "horizontal-resize/frame-39.png",
-          "label": "e4-cl",
+          "label": "e7-smil",
           "duration_ms": 50
         },
         {
           "png": "horizontal-resize/frame-40.png",
-          "label": "e1-ac",
+          "label": "e7-smil",
           "duration_ms": 50
         },
         {
           "png": "horizontal-resize/frame-41.png",
-          "label": "e0",
+          "label": "e7-smil",
           "duration_ms": 50
         },
         {
           "png": "horizontal-resize/frame-42.png",
-          "label": "e0",
+          "label": "e7-smil",
           "duration_ms": 50
         },
         {
           "png": "horizontal-resize/frame-43.png",
-          "label": "e0",
+          "label": "e7-smil",
           "duration_ms": 50
         },
         {
           "png": "horizontal-resize/frame-44.png",
-          "label": "e0",
+          "label": "e7-smil",
           "duration_ms": 50
         },
         {
           "png": "horizontal-resize/frame-45.png",
-          "label": "e0",
+          "label": "e4-smil",
           "duration_ms": 50
         },
         {
           "png": "horizontal-resize/frame-46.png",
-          "label": "e0",
+          "label": "e1-smil",
           "duration_ms": 50
         },
         {
           "png": "horizontal-resize/frame-47.png",
-          "label": "e0",
+          "label": "e0-smil",
           "duration_ms": 50
         },
         {
           "png": "horizontal-resize/frame-48.png",
-          "label": "e0",
+          "label": "e0-half",
           "duration_ms": 50
         },
         {
           "png": "horizontal-resize/frame-49.png",
-          "label": "e0",
+          "label": "e0-half",
           "duration_ms": 50
         },
         {
           "png": "horizontal-resize/frame-50.png",
-          "label": "e0-r-8",
+          "label": "e0-open",
           "duration_ms": 50
         },
         {
           "png": "horizontal-resize/frame-51.png",
-          "label": "e3-r-14",
+          "label": "e0-open",
           "duration_ms": 50
         },
         {
           "png": "horizontal-resize/frame-52.png",
-          "label": "e6-r-16",
+          "label": "e0-open",
           "duration_ms": 50
         },
         {
           "png": "horizontal-resize/frame-53.png",
-          "label": "e7-r-12",
+          "label": "e0-open",
           "duration_ms": 50
         },
         {
           "png": "horizontal-resize/frame-54.png",
-          "label": "e7-r+4",
+          "label": "e0-open",
           "duration_ms": 50
         },
         {
           "png": "horizontal-resize/frame-55.png",
-          "label": "e7-r-4",
+          "label": "e0-open",
           "duration_ms": 50
         },
         {
           "png": "horizontal-resize/frame-56.png",
-          "label": "e7-r-2",
-          "duration_ms": 50
-        },
-        {
-          "png": "horizontal-resize/frame-57.png",
-          "label": "e7",
-          "duration_ms": 50
-        },
-        {
-          "png": "horizontal-resize/frame-58.png",
-          "label": "e7",
-          "duration_ms": 50
-        },
-        {
-          "png": "horizontal-resize/frame-59.png",
-          "label": "e7",
-          "duration_ms": 50
-        },
-        {
-          "png": "horizontal-resize/frame-60.png",
-          "label": "e7",
-          "duration_ms": 50
-        },
-        {
-          "png": "horizontal-resize/frame-61.png",
-          "label": "e7",
-          "duration_ms": 50
-        },
-        {
-          "png": "horizontal-resize/frame-62.png",
-          "label": "e7",
-          "duration_ms": 50
-        },
-        {
-          "png": "horizontal-resize/frame-63.png",
-          "label": "e4",
-          "duration_ms": 50
-        },
-        {
-          "png": "horizontal-resize/frame-64.png",
-          "label": "e1",
-          "duration_ms": 50
-        },
-        {
-          "png": "horizontal-resize/frame-65.png",
-          "label": "e0",
-          "duration_ms": 50
-        },
-        {
-          "png": "horizontal-resize/frame-66.png",
-          "label": "e0",
-          "duration_ms": 50
-        },
-        {
-          "png": "horizontal-resize/frame-67.png",
-          "label": "e0",
-          "duration_ms": 50
-        },
-        {
-          "png": "horizontal-resize/frame-68.png",
-          "label": "e0",
-          "duration_ms": 50
-        },
-        {
-          "png": "horizontal-resize/frame-69.png",
-          "label": "e0",
-          "duration_ms": 50
-        },
-        {
-          "png": "horizontal-resize/frame-70.png",
-          "label": "e0",
-          "duration_ms": 50
-        },
-        {
-          "png": "horizontal-resize/frame-71.png",
-          "label": "e0",
-          "duration_ms": 50
-        },
-        {
-          "png": "horizontal-resize/frame-72.png",
-          "label": "e0",
+          "label": "e0-open",
           "duration_ms": 50
         }
       ]
@@ -1880,362 +1792,282 @@
       "frames": [
         {
           "png": "diagonal-resize-nw-se/frame-01.png",
-          "label": "e0",
+          "label": "e0-open",
           "duration_ms": 50
         },
         {
           "png": "diagonal-resize-nw-se/frame-02.png",
-          "label": "e0",
+          "label": "e0-open",
           "duration_ms": 50
         },
         {
           "png": "diagonal-resize-nw-se/frame-03.png",
-          "label": "e3",
+          "label": "e3-open",
           "duration_ms": 50
         },
         {
           "png": "diagonal-resize-nw-se/frame-04.png",
-          "label": "e6",
+          "label": "e6-open",
           "duration_ms": 50
         },
         {
           "png": "diagonal-resize-nw-se/frame-05.png",
-          "label": "e7",
+          "label": "e7-open",
           "duration_ms": 50
         },
         {
           "png": "diagonal-resize-nw-se/frame-06.png",
-          "label": "e7",
+          "label": "e7-open",
           "duration_ms": 50
         },
         {
           "png": "diagonal-resize-nw-se/frame-07.png",
-          "label": "e7",
+          "label": "e7-open",
           "duration_ms": 50
         },
         {
           "png": "diagonal-resize-nw-se/frame-08.png",
-          "label": "e7",
+          "label": "e7-open",
           "duration_ms": 50
         },
         {
           "png": "diagonal-resize-nw-se/frame-09.png",
-          "label": "e7",
+          "label": "e7-open",
           "duration_ms": 50
         },
         {
           "png": "diagonal-resize-nw-se/frame-10.png",
-          "label": "e7",
+          "label": "e7-half",
           "duration_ms": 50
         },
         {
           "png": "diagonal-resize-nw-se/frame-11.png",
-          "label": "e7",
+          "label": "e7-almo",
           "duration_ms": 50
         },
         {
           "png": "diagonal-resize-nw-se/frame-12.png",
-          "label": "e7",
+          "label": "e7-clos",
           "duration_ms": 50
         },
         {
           "png": "diagonal-resize-nw-se/frame-13.png",
-          "label": "e7",
+          "label": "e7-clos",
           "duration_ms": 50
         },
         {
           "png": "diagonal-resize-nw-se/frame-14.png",
-          "label": "e7-r-8",
+          "label": "e7-almo",
           "duration_ms": 50
         },
         {
           "png": "diagonal-resize-nw-se/frame-15.png",
-          "label": "e4-r-14",
+          "label": "e7-half",
           "duration_ms": 50
         },
         {
           "png": "diagonal-resize-nw-se/frame-16.png",
-          "label": "e1-r-16",
+          "label": "e7-open",
           "duration_ms": 50
         },
         {
           "png": "diagonal-resize-nw-se/frame-17.png",
-          "label": "e0-r-12",
+          "label": "e4-open",
           "duration_ms": 50
         },
         {
           "png": "diagonal-resize-nw-se/frame-18.png",
-          "label": "e0-r+4",
+          "label": "e1-open",
           "duration_ms": 50
         },
         {
           "png": "diagonal-resize-nw-se/frame-19.png",
-          "label": "e0-r-4",
+          "label": "e0-open",
           "duration_ms": 50
         },
         {
           "png": "diagonal-resize-nw-se/frame-20.png",
-          "label": "e0-r-2",
+          "label": "e0-open",
           "duration_ms": 50
         },
         {
           "png": "diagonal-resize-nw-se/frame-21.png",
-          "label": "e0",
+          "label": "e0-open",
           "duration_ms": 50
         },
         {
           "png": "diagonal-resize-nw-se/frame-22.png",
-          "label": "e0",
+          "label": "e0-open",
           "duration_ms": 50
         },
         {
           "png": "diagonal-resize-nw-se/frame-23.png",
-          "label": "e0",
+          "label": "e0-open",
           "duration_ms": 50
         },
         {
           "png": "diagonal-resize-nw-se/frame-24.png",
-          "label": "e0",
+          "label": "e0-open",
           "duration_ms": 50
         },
         {
           "png": "diagonal-resize-nw-se/frame-25.png",
-          "label": "e0",
+          "label": "e0-half",
           "duration_ms": 50
         },
         {
           "png": "diagonal-resize-nw-se/frame-26.png",
-          "label": "e0",
+          "label": "e0-smil",
           "duration_ms": 50
         },
         {
           "png": "diagonal-resize-nw-se/frame-27.png",
-          "label": "e3",
+          "label": "e0-smil",
           "duration_ms": 50
         },
         {
           "png": "diagonal-resize-nw-se/frame-28.png",
-          "label": "e6",
+          "label": "e0-smil",
           "duration_ms": 50
         },
         {
           "png": "diagonal-resize-nw-se/frame-29.png",
-          "label": "e7",
+          "label": "e0-smil",
           "duration_ms": 50
         },
         {
           "png": "diagonal-resize-nw-se/frame-30.png",
-          "label": "e7",
+          "label": "e0-smil",
           "duration_ms": 50
         },
         {
           "png": "diagonal-resize-nw-se/frame-31.png",
-          "label": "e7",
+          "label": "e3-smil",
           "duration_ms": 50
         },
         {
           "png": "diagonal-resize-nw-se/frame-32.png",
-          "label": "e7",
+          "label": "e6-smil",
           "duration_ms": 50
         },
         {
           "png": "diagonal-resize-nw-se/frame-33.png",
-          "label": "e7",
+          "label": "e7-smil",
           "duration_ms": 50
         },
         {
           "png": "diagonal-resize-nw-se/frame-34.png",
-          "label": "e7",
+          "label": "e7-smil",
           "duration_ms": 50
         },
         {
           "png": "diagonal-resize-nw-se/frame-35.png",
-          "label": "e7",
+          "label": "e7-smil",
           "duration_ms": 50
         },
         {
           "png": "diagonal-resize-nw-se/frame-36.png",
-          "label": "e7",
+          "label": "e7-smil",
           "duration_ms": 50
         },
         {
           "png": "diagonal-resize-nw-se/frame-37.png",
-          "label": "e7-ac",
+          "label": "e7-smil",
           "duration_ms": 50
         },
         {
           "png": "diagonal-resize-nw-se/frame-38.png",
-          "label": "e7-cl",
+          "label": "e7-smil",
           "duration_ms": 50
         },
         {
           "png": "diagonal-resize-nw-se/frame-39.png",
-          "label": "e4-cl",
+          "label": "e7-smil",
           "duration_ms": 50
         },
         {
           "png": "diagonal-resize-nw-se/frame-40.png",
-          "label": "e1-ac",
+          "label": "e7-smil",
           "duration_ms": 50
         },
         {
           "png": "diagonal-resize-nw-se/frame-41.png",
-          "label": "e0",
+          "label": "e7-smil",
           "duration_ms": 50
         },
         {
           "png": "diagonal-resize-nw-se/frame-42.png",
-          "label": "e0",
+          "label": "e7-smil",
           "duration_ms": 50
         },
         {
           "png": "diagonal-resize-nw-se/frame-43.png",
-          "label": "e0",
+          "label": "e7-smil",
           "duration_ms": 50
         },
         {
           "png": "diagonal-resize-nw-se/frame-44.png",
-          "label": "e0",
+          "label": "e7-smil",
           "duration_ms": 50
         },
         {
           "png": "diagonal-resize-nw-se/frame-45.png",
-          "label": "e0",
+          "label": "e4-smil",
           "duration_ms": 50
         },
         {
           "png": "diagonal-resize-nw-se/frame-46.png",
-          "label": "e0",
+          "label": "e1-smil",
           "duration_ms": 50
         },
         {
           "png": "diagonal-resize-nw-se/frame-47.png",
-          "label": "e0",
+          "label": "e0-smil",
           "duration_ms": 50
         },
         {
           "png": "diagonal-resize-nw-se/frame-48.png",
-          "label": "e0",
+          "label": "e0-half",
           "duration_ms": 50
         },
         {
           "png": "diagonal-resize-nw-se/frame-49.png",
-          "label": "e0",
+          "label": "e0-half",
           "duration_ms": 50
         },
         {
           "png": "diagonal-resize-nw-se/frame-50.png",
-          "label": "e0-r-8",
+          "label": "e0-open",
           "duration_ms": 50
         },
         {
           "png": "diagonal-resize-nw-se/frame-51.png",
-          "label": "e3-r-14",
+          "label": "e0-open",
           "duration_ms": 50
         },
         {
           "png": "diagonal-resize-nw-se/frame-52.png",
-          "label": "e6-r-16",
+          "label": "e0-open",
           "duration_ms": 50
         },
         {
           "png": "diagonal-resize-nw-se/frame-53.png",
-          "label": "e7-r-12",
+          "label": "e0-open",
           "duration_ms": 50
         },
         {
           "png": "diagonal-resize-nw-se/frame-54.png",
-          "label": "e7-r+4",
+          "label": "e0-open",
           "duration_ms": 50
         },
         {
           "png": "diagonal-resize-nw-se/frame-55.png",
-          "label": "e7-r-4",
+          "label": "e0-open",
           "duration_ms": 50
         },
         {
           "png": "diagonal-resize-nw-se/frame-56.png",
-          "label": "e7-r-2",
-          "duration_ms": 50
-        },
-        {
-          "png": "diagonal-resize-nw-se/frame-57.png",
-          "label": "e7",
-          "duration_ms": 50
-        },
-        {
-          "png": "diagonal-resize-nw-se/frame-58.png",
-          "label": "e7",
-          "duration_ms": 50
-        },
-        {
-          "png": "diagonal-resize-nw-se/frame-59.png",
-          "label": "e7",
-          "duration_ms": 50
-        },
-        {
-          "png": "diagonal-resize-nw-se/frame-60.png",
-          "label": "e7",
-          "duration_ms": 50
-        },
-        {
-          "png": "diagonal-resize-nw-se/frame-61.png",
-          "label": "e7",
-          "duration_ms": 50
-        },
-        {
-          "png": "diagonal-resize-nw-se/frame-62.png",
-          "label": "e7",
-          "duration_ms": 50
-        },
-        {
-          "png": "diagonal-resize-nw-se/frame-63.png",
-          "label": "e4",
-          "duration_ms": 50
-        },
-        {
-          "png": "diagonal-resize-nw-se/frame-64.png",
-          "label": "e1",
-          "duration_ms": 50
-        },
-        {
-          "png": "diagonal-resize-nw-se/frame-65.png",
-          "label": "e0",
-          "duration_ms": 50
-        },
-        {
-          "png": "diagonal-resize-nw-se/frame-66.png",
-          "label": "e0",
-          "duration_ms": 50
-        },
-        {
-          "png": "diagonal-resize-nw-se/frame-67.png",
-          "label": "e0",
-          "duration_ms": 50
-        },
-        {
-          "png": "diagonal-resize-nw-se/frame-68.png",
-          "label": "e0",
-          "duration_ms": 50
-        },
-        {
-          "png": "diagonal-resize-nw-se/frame-69.png",
-          "label": "e0",
-          "duration_ms": 50
-        },
-        {
-          "png": "diagonal-resize-nw-se/frame-70.png",
-          "label": "e0",
-          "duration_ms": 50
-        },
-        {
-          "png": "diagonal-resize-nw-se/frame-71.png",
-          "label": "e0",
-          "duration_ms": 50
-        },
-        {
-          "png": "diagonal-resize-nw-se/frame-72.png",
-          "label": "e0",
+          "label": "e0-open",
           "duration_ms": 50
         }
       ]
@@ -2253,362 +2085,282 @@
       "frames": [
         {
           "png": "diagonal-resize-ne-sw/frame-01.png",
-          "label": "e0",
+          "label": "e0-open",
           "duration_ms": 50
         },
         {
           "png": "diagonal-resize-ne-sw/frame-02.png",
-          "label": "e0",
+          "label": "e0-open",
           "duration_ms": 50
         },
         {
           "png": "diagonal-resize-ne-sw/frame-03.png",
-          "label": "e3",
+          "label": "e3-open",
           "duration_ms": 50
         },
         {
           "png": "diagonal-resize-ne-sw/frame-04.png",
-          "label": "e6",
+          "label": "e6-open",
           "duration_ms": 50
         },
         {
           "png": "diagonal-resize-ne-sw/frame-05.png",
-          "label": "e7",
+          "label": "e7-open",
           "duration_ms": 50
         },
         {
           "png": "diagonal-resize-ne-sw/frame-06.png",
-          "label": "e7",
+          "label": "e7-open",
           "duration_ms": 50
         },
         {
           "png": "diagonal-resize-ne-sw/frame-07.png",
-          "label": "e7",
+          "label": "e7-open",
           "duration_ms": 50
         },
         {
           "png": "diagonal-resize-ne-sw/frame-08.png",
-          "label": "e7",
+          "label": "e7-open",
           "duration_ms": 50
         },
         {
           "png": "diagonal-resize-ne-sw/frame-09.png",
-          "label": "e7",
+          "label": "e7-open",
           "duration_ms": 50
         },
         {
           "png": "diagonal-resize-ne-sw/frame-10.png",
-          "label": "e7",
+          "label": "e7-half",
           "duration_ms": 50
         },
         {
           "png": "diagonal-resize-ne-sw/frame-11.png",
-          "label": "e7",
+          "label": "e7-almo",
           "duration_ms": 50
         },
         {
           "png": "diagonal-resize-ne-sw/frame-12.png",
-          "label": "e7",
+          "label": "e7-clos",
           "duration_ms": 50
         },
         {
           "png": "diagonal-resize-ne-sw/frame-13.png",
-          "label": "e7",
+          "label": "e7-clos",
           "duration_ms": 50
         },
         {
           "png": "diagonal-resize-ne-sw/frame-14.png",
-          "label": "e7-r-8",
+          "label": "e7-almo",
           "duration_ms": 50
         },
         {
           "png": "diagonal-resize-ne-sw/frame-15.png",
-          "label": "e4-r-14",
+          "label": "e7-half",
           "duration_ms": 50
         },
         {
           "png": "diagonal-resize-ne-sw/frame-16.png",
-          "label": "e1-r-16",
+          "label": "e7-open",
           "duration_ms": 50
         },
         {
           "png": "diagonal-resize-ne-sw/frame-17.png",
-          "label": "e0-r-12",
+          "label": "e4-open",
           "duration_ms": 50
         },
         {
           "png": "diagonal-resize-ne-sw/frame-18.png",
-          "label": "e0-r+4",
+          "label": "e1-open",
           "duration_ms": 50
         },
         {
           "png": "diagonal-resize-ne-sw/frame-19.png",
-          "label": "e0-r-4",
+          "label": "e0-open",
           "duration_ms": 50
         },
         {
           "png": "diagonal-resize-ne-sw/frame-20.png",
-          "label": "e0-r-2",
+          "label": "e0-open",
           "duration_ms": 50
         },
         {
           "png": "diagonal-resize-ne-sw/frame-21.png",
-          "label": "e0",
+          "label": "e0-open",
           "duration_ms": 50
         },
         {
           "png": "diagonal-resize-ne-sw/frame-22.png",
-          "label": "e0",
+          "label": "e0-open",
           "duration_ms": 50
         },
         {
           "png": "diagonal-resize-ne-sw/frame-23.png",
-          "label": "e0",
+          "label": "e0-open",
           "duration_ms": 50
         },
         {
           "png": "diagonal-resize-ne-sw/frame-24.png",
-          "label": "e0",
+          "label": "e0-open",
           "duration_ms": 50
         },
         {
           "png": "diagonal-resize-ne-sw/frame-25.png",
-          "label": "e0",
+          "label": "e0-half",
           "duration_ms": 50
         },
         {
           "png": "diagonal-resize-ne-sw/frame-26.png",
-          "label": "e0",
+          "label": "e0-smil",
           "duration_ms": 50
         },
         {
           "png": "diagonal-resize-ne-sw/frame-27.png",
-          "label": "e3",
+          "label": "e0-smil",
           "duration_ms": 50
         },
         {
           "png": "diagonal-resize-ne-sw/frame-28.png",
-          "label": "e6",
+          "label": "e0-smil",
           "duration_ms": 50
         },
         {
           "png": "diagonal-resize-ne-sw/frame-29.png",
-          "label": "e7",
+          "label": "e0-smil",
           "duration_ms": 50
         },
         {
           "png": "diagonal-resize-ne-sw/frame-30.png",
-          "label": "e7",
+          "label": "e0-smil",
           "duration_ms": 50
         },
         {
           "png": "diagonal-resize-ne-sw/frame-31.png",
-          "label": "e7",
+          "label": "e3-smil",
           "duration_ms": 50
         },
         {
           "png": "diagonal-resize-ne-sw/frame-32.png",
-          "label": "e7",
+          "label": "e6-smil",
           "duration_ms": 50
         },
         {
           "png": "diagonal-resize-ne-sw/frame-33.png",
-          "label": "e7",
+          "label": "e7-smil",
           "duration_ms": 50
         },
         {
           "png": "diagonal-resize-ne-sw/frame-34.png",
-          "label": "e7",
+          "label": "e7-smil",
           "duration_ms": 50
         },
         {
           "png": "diagonal-resize-ne-sw/frame-35.png",
-          "label": "e7",
+          "label": "e7-smil",
           "duration_ms": 50
         },
         {
           "png": "diagonal-resize-ne-sw/frame-36.png",
-          "label": "e7",
+          "label": "e7-smil",
           "duration_ms": 50
         },
         {
           "png": "diagonal-resize-ne-sw/frame-37.png",
-          "label": "e7-ac",
+          "label": "e7-smil",
           "duration_ms": 50
         },
         {
           "png": "diagonal-resize-ne-sw/frame-38.png",
-          "label": "e7-cl",
+          "label": "e7-smil",
           "duration_ms": 50
         },
         {
           "png": "diagonal-resize-ne-sw/frame-39.png",
-          "label": "e4-cl",
+          "label": "e7-smil",
           "duration_ms": 50
         },
         {
           "png": "diagonal-resize-ne-sw/frame-40.png",
-          "label": "e1-ac",
+          "label": "e7-smil",
           "duration_ms": 50
         },
         {
           "png": "diagonal-resize-ne-sw/frame-41.png",
-          "label": "e0",
+          "label": "e7-smil",
           "duration_ms": 50
         },
         {
           "png": "diagonal-resize-ne-sw/frame-42.png",
-          "label": "e0",
+          "label": "e7-smil",
           "duration_ms": 50
         },
         {
           "png": "diagonal-resize-ne-sw/frame-43.png",
-          "label": "e0",
+          "label": "e7-smil",
           "duration_ms": 50
         },
         {
           "png": "diagonal-resize-ne-sw/frame-44.png",
-          "label": "e0",
+          "label": "e7-smil",
           "duration_ms": 50
         },
         {
           "png": "diagonal-resize-ne-sw/frame-45.png",
-          "label": "e0",
+          "label": "e4-smil",
           "duration_ms": 50
         },
         {
           "png": "diagonal-resize-ne-sw/frame-46.png",
-          "label": "e0",
+          "label": "e1-smil",
           "duration_ms": 50
         },
         {
           "png": "diagonal-resize-ne-sw/frame-47.png",
-          "label": "e0",
+          "label": "e0-smil",
           "duration_ms": 50
         },
         {
           "png": "diagonal-resize-ne-sw/frame-48.png",
-          "label": "e0",
+          "label": "e0-half",
           "duration_ms": 50
         },
         {
           "png": "diagonal-resize-ne-sw/frame-49.png",
-          "label": "e0",
+          "label": "e0-half",
           "duration_ms": 50
         },
         {
           "png": "diagonal-resize-ne-sw/frame-50.png",
-          "label": "e0-r-8",
+          "label": "e0-open",
           "duration_ms": 50
         },
         {
           "png": "diagonal-resize-ne-sw/frame-51.png",
-          "label": "e3-r-14",
+          "label": "e0-open",
           "duration_ms": 50
         },
         {
           "png": "diagonal-resize-ne-sw/frame-52.png",
-          "label": "e6-r-16",
+          "label": "e0-open",
           "duration_ms": 50
         },
         {
           "png": "diagonal-resize-ne-sw/frame-53.png",
-          "label": "e7-r-12",
+          "label": "e0-open",
           "duration_ms": 50
         },
         {
           "png": "diagonal-resize-ne-sw/frame-54.png",
-          "label": "e7-r+4",
+          "label": "e0-open",
           "duration_ms": 50
         },
         {
           "png": "diagonal-resize-ne-sw/frame-55.png",
-          "label": "e7-r-4",
+          "label": "e0-open",
           "duration_ms": 50
         },
         {
           "png": "diagonal-resize-ne-sw/frame-56.png",
-          "label": "e7-r-2",
-          "duration_ms": 50
-        },
-        {
-          "png": "diagonal-resize-ne-sw/frame-57.png",
-          "label": "e7",
-          "duration_ms": 50
-        },
-        {
-          "png": "diagonal-resize-ne-sw/frame-58.png",
-          "label": "e7",
-          "duration_ms": 50
-        },
-        {
-          "png": "diagonal-resize-ne-sw/frame-59.png",
-          "label": "e7",
-          "duration_ms": 50
-        },
-        {
-          "png": "diagonal-resize-ne-sw/frame-60.png",
-          "label": "e7",
-          "duration_ms": 50
-        },
-        {
-          "png": "diagonal-resize-ne-sw/frame-61.png",
-          "label": "e7",
-          "duration_ms": 50
-        },
-        {
-          "png": "diagonal-resize-ne-sw/frame-62.png",
-          "label": "e7",
-          "duration_ms": 50
-        },
-        {
-          "png": "diagonal-resize-ne-sw/frame-63.png",
-          "label": "e4",
-          "duration_ms": 50
-        },
-        {
-          "png": "diagonal-resize-ne-sw/frame-64.png",
-          "label": "e1",
-          "duration_ms": 50
-        },
-        {
-          "png": "diagonal-resize-ne-sw/frame-65.png",
-          "label": "e0",
-          "duration_ms": 50
-        },
-        {
-          "png": "diagonal-resize-ne-sw/frame-66.png",
-          "label": "e0",
-          "duration_ms": 50
-        },
-        {
-          "png": "diagonal-resize-ne-sw/frame-67.png",
-          "label": "e0",
-          "duration_ms": 50
-        },
-        {
-          "png": "diagonal-resize-ne-sw/frame-68.png",
-          "label": "e0",
-          "duration_ms": 50
-        },
-        {
-          "png": "diagonal-resize-ne-sw/frame-69.png",
-          "label": "e0",
-          "duration_ms": 50
-        },
-        {
-          "png": "diagonal-resize-ne-sw/frame-70.png",
-          "label": "e0",
-          "duration_ms": 50
-        },
-        {
-          "png": "diagonal-resize-ne-sw/frame-71.png",
-          "label": "e0",
-          "duration_ms": 50
-        },
-        {
-          "png": "diagonal-resize-ne-sw/frame-72.png",
-          "label": "e0",
+          "label": "e0-open",
           "duration_ms": 50
         }
       ]
