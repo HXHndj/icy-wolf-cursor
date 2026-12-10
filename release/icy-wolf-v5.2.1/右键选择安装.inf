@@ -32,8 +32,8 @@ Location Select.cur
 Person Select.cur
 
 [Strings]
-CUR_DIR       = "Cursors\IcyWolfV5_2"
-SCHEME_NAME   = "Icy Wolf v5.2"
+CUR_DIR       = "Cursors\IcyWolfV5_2_1"
+SCHEME_NAME   = "Icy Wolf v5.2.1"
 pointer       = "Normal Select.ani"
 help          = "Help Select.ani"
 work          = "Work.ani"
